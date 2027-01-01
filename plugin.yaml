@@ -1,0 +1,22 @@
+name: bale
+version: 0.1.0
+description:  "Bale gateway adapter for Hermes Agent. Connects to Bale and relays messages between 
+  Bale chats/groups/topics and the Hermes agent."
+
+entry_point: __init__:register
+kind: platform
+
+requires_env:
+  - name: BALE_BOT_TOKEN
+    description: Bot token from @BotFather
+    password: true
+  - name: BALE_ALLOWED_USERS
+    description: Your numeric user ID from @user­in­fobot, Comma-separated numeric user IDs allowed to message the bot
+  - name: BALE_HOME_CHANNEL
+    description: Bale numeric user ID
+
+optional_env:
+  # - name: BALE_ALLOWED_USERS
+  #   description: Comma-separated Bale numeric user IDs allowed to message the bot
+  - name: BALE_API_HOST
+    description: Bale Bot API hostname
