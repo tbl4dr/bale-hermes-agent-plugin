@@ -2,7 +2,7 @@ name: bale
 version: 0.1.0
 description:  "Bale gateway adapter for Hermes Agent. Connects to Bale and relays messages between 
   Bale chats/groups/topics and the Hermes agent."
-
+author: Milad
 entry_point: __init__:register
 kind: platform
 
