@@ -4,16 +4,6 @@ To set up [Bale](https://bale.ai) Messenger For [Hermes Agent](https://github.co
 
 ## Files
 
-| File | Purpose |
-|---|---|
-| `__init__.py` | Tool schema, handler, and `register(ctx)` entry point |
-| `plugin.yaml` | Plugin manifest `name, tools, env vars, Hermes version` |
-
-For a full multi-file tutorial that also covers hooks, CLI commands, and data
-files, see [Build a Hermes Plugin](https://hermes-agent.nousresearch.com/docs/guides/build-a-hermes-plugin).
-
-## Repository layout
-
 ```
 .hermes/
 ├── plugins/                
@@ -23,6 +13,15 @@ files, see [Build a Hermes Plugin](https://hermes-agent.nousresearch.com/docs/gu
 │   └── ...                 
 └── ...
 ```
+
+| File | Purpose |
+|---|---|
+| `__init__.py` | Tool schema, handler, and `register(ctx)` entry point |
+| `plugin.yaml` | Plugin manifest `name, tools, env vars, Hermes version` |
+
+For a full multi-file tutorial that also covers hooks, CLI commands, and data
+files, see [Build a Hermes Plugin](https://hermes-agent.nousresearch.com/docs/guides/build-a-hermes-plugin).
+
 
 ## Step 1: Create a Bot via BotFather (BALE_BOT_TOKEN_BOT_TOKEN)
 
