@@ -1,6 +1,7 @@
 # Bale Plugin/Platform For hermes agent
 
-To set up [Bale](https://bale.ai) Messenger For [Hermes Agent](https://github.com/NousResearch/hermes-agent) , create a bot with @BotFather, put its token and your numeric user ID into Hermes, and run the gateway
+[Bale](https://bale.ai) gateway adapter for [Hermes Agent](https://github.com/NousResearch/hermes-agent). Connects to Bale and relays messages (currently only as text) between Bale chats and the Hermes agent, create a bot with @BotFather, put its token and your numeric user ID into Hermes, and use.
+
 
 ## Files
 
@@ -70,5 +71,7 @@ hermes plugins config bale
 ```bash
 hermes plugins doctor --ci bale
 hermes plugins validate <~/.hermes/plugins/bale>
+hermes gateway restart
+hermes gateway status
 ```
 
